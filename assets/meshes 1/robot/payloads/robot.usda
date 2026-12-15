@@ -1,0 +1,235 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "solidworks_exported_robot"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+over "solidworks_exported_robot" (
+    prepend apiSchemas = ["IsaacRobotAPI"]
+)
+{
+    prepend rel isaac:physics:robotJoints = [
+        </solidworks_exported_robot/Physics/root_joint>,
+        </solidworks_exported_robot/Physics/angle1_6>,
+        </solidworks_exported_robot/Physics/angle2_7>,
+        </solidworks_exported_robot/Physics/angle3_8>,
+        </solidworks_exported_robot/Physics/distance3_9>,
+        </solidworks_exported_robot/Physics/gripper_stroke_rco_1>,
+        </solidworks_exported_robot/Physics/gripper_stroke_rsa_2>,
+        </solidworks_exported_robot/Physics/gripper_stroke_pfs_3>,
+        </solidworks_exported_robot/Physics/gripper_stroke_fsa_4>,
+        </solidworks_exported_robot/Physics/gripper_stroke_qsx_5>,
+        </solidworks_exported_robot/Physics/gripper_stroke_rco_mimic_1_10>,
+        </solidworks_exported_robot/Physics/gripper_stroke_rsa_mimic_1_11>,
+        </solidworks_exported_robot/Physics/gripper_stroke_pfs_mimic_1_12>,
+        </solidworks_exported_robot/Physics/gripper_stroke_fsa_mimic_1_13>,
+        </solidworks_exported_robot/Physics/gripper_stroke_qsx_mimic_1_14>,
+    ]
+    prepend rel isaac:physics:robotLinks = [
+        </solidworks_exported_robot/Geometry/base_link>,
+        </solidworks_exported_robot/Geometry/base_link/link_12>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_8>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_6>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_4>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_2>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_10>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_9>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_7>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_5>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_3>,
+        </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_11>,
+    ]
+    token isaac:robotType = "Default"
+
+    over "Geometry"
+    {
+        over "base_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+            over "link_12" (
+                prepend apiSchemas = ["IsaacLinkAPI"]
+            )
+            {
+                over "link_13" (
+                    prepend apiSchemas = ["IsaacLinkAPI"]
+                )
+                {
+                    over "dummy_link_1_0" (
+                        prepend apiSchemas = ["IsaacLinkAPI"]
+                    )
+                    {
+                        over "link_1" (
+                            prepend apiSchemas = ["IsaacLinkAPI"]
+                        )
+                        {
+                            over "link_8" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                            }
+
+                            over "link_6" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                            }
+
+                            over "link_4" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                            }
+
+                            over "link_2" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                            }
+
+                            over "link_10" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                            }
+
+                            over "link_9" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                            }
+
+                            over "link_7" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                            }
+
+                            over "link_5" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                            }
+
+                            over "link_3" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                            }
+
+                            over "link_11" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "root_joint" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_rco_1" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_rsa_2" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_pfs_3" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_fsa_4" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_qsx_5" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "angle1_6" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "angle2_7" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "angle3_8" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "distance3_9" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_rco_mimic_1_10" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_rsa_mimic_1_11" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_pfs_mimic_1_12" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_fsa_mimic_1_13" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_qsx_mimic_1_14" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+    }
+}
+

@@ -1,0 +1,232 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "solidworks_exported_robot"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "solidworks_exported_robot"
+{
+    over "Physics"
+    {
+        over "gripper_stroke_rco_1" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_rsa_2" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_pfs_3" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_fsa_4" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_qsx_5" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "angle1_6" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "angle2_7" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "angle3_8" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "distance3_9" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_rco_mimic_1_10" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_rsa_mimic_1_11" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_pfs_mimic_1_12" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_fsa_mimic_1_13" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        over "gripper_stroke_qsx_mimic_1_14" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+        )
+        {
+        }
+
+        def MjcActuator "gripper_stroke_rco_1_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/gripper_stroke_rco_1>
+        }
+
+        def MjcActuator "gripper_stroke_rsa_2_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/gripper_stroke_rsa_2>
+        }
+
+        def MjcActuator "gripper_stroke_pfs_3_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/gripper_stroke_pfs_3>
+        }
+
+        def MjcActuator "gripper_stroke_fsa_4_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/gripper_stroke_fsa_4>
+        }
+
+        def MjcActuator "gripper_stroke_qsx_5_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/gripper_stroke_qsx_5>
+        }
+
+        def MjcActuator "angle1_6_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/angle1_6>
+        }
+
+        def MjcActuator "angle2_7_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/angle2_7>
+        }
+
+        def MjcActuator "angle3_8_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/angle3_8>
+        }
+
+        def MjcActuator "distance3_9_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/distance3_9>
+        }
+
+        def MjcActuator "gripper_stroke_rco_mimic_1_10_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/gripper_stroke_rco_mimic_1_10>
+        }
+
+        def MjcActuator "gripper_stroke_rsa_mimic_1_11_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/gripper_stroke_rsa_mimic_1_11>
+        }
+
+        def MjcActuator "gripper_stroke_pfs_mimic_1_12_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/gripper_stroke_pfs_mimic_1_12>
+        }
+
+        def MjcActuator "gripper_stroke_fsa_mimic_1_13_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/gripper_stroke_fsa_mimic_1_13>
+        }
+
+        def MjcActuator "gripper_stroke_qsx_mimic_1_14_actuator"
+        {
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            custom rel mjc:target
+            append rel mjc:target = </solidworks_exported_robot/Physics/gripper_stroke_qsx_mimic_1_14>
+        }
+    }
+}
+

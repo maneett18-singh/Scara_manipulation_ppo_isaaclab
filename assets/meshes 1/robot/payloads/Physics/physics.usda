@@ -1,0 +1,485 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "solidworks_exported_robot"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+over "solidworks_exported_robot"
+{
+    over "Geometry"
+    {
+        over "base_link" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsArticulationRootAPI", "NewtonArticulationRootAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+        )
+        {
+            double[] newton:inertia = [1.4676489415569, 1.52833616428422, 0.957930110215937, 0.00009899062619611, -0.00717623731756423, -0.0000685436629780023]
+            bool newton:selfCollisionEnabled = 0
+            point3f physics:centerOfMass = (0.050147, -0.099955, 0.213209)
+            float3 physics:diagonalInertia = (0.9578291, 1.4677498, 1.5283363)
+            float physics:mass = 62.08485
+            quatf physics:principalAxes = (-0.50306165, 0.50395066, 0.49608886, 0.4968486)
+
+            over "link_12" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+            )
+            {
+                double[] newton:inertia = [0.185604371761196, 1.60095886455532, 1.55447026790456, 0.0000358069148820326, 0.118494567003037, 0.000103232129508776]
+                point3f physics:centerOfMass = (-0.119774, 0.000008, 0.145136)
+                float3 physics:diagonalInertia = (0.17542273, 1.5646516, 1.6009592)
+                float physics:mass = 35.102074
+                quatf physics:principalAxes = (0.7054266, 0.7074869, 0.030244458, -0.030346138)
+
+                over "link_13" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                )
+                {
+                    double[] newton:inertia = [0.793809995849766, 2.39258011435131, 1.76817367687363, 0.00477623109232187, 0.368937704385439, -0.00289119357565034]
+                    point3f physics:centerOfMass = (-0.213441, -0.001322, 0.147553)
+                    float3 physics:diagonalInertia = (0.6698599, 1.8921036, 2.3926003)
+                    float physics:mass = 49.216743
+                    quatf physics:principalAxes = (0.6988731, 0.69681156, 0.113114834, -0.1150438)
+
+                    over "dummy_link_1_0" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                    )
+                    {
+                        double[] newton:inertia = [0.000001, 0.000001, 0.000001, 0, 0, 0]
+                        point3f physics:centerOfMass = (0, 0, 0)
+                        float3 physics:diagonalInertia = (0.000001, 0.000001, 0.000001)
+                        float physics:mass = 0.001
+                        quatf physics:principalAxes = (1, 0, 0, 0)
+
+                        over "link_1" (
+                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                        )
+                        {
+                            double[] newton:inertia = [0.23143878451975, 0.223489440345501, 0.126507992628844, 0.00259133177263572, 0.0364924236615007, -0.00155357899934959]
+                            point3f physics:centerOfMass = (0.021867, -0.004379, 0.135663)
+                            float3 physics:diagonalInertia = (0.115017734, 0.22333035, 0.24308814)
+                            float physics:mass = 12.536717
+                            quatf physics:principalAxes = (-0.5914316, -0.021881854, 0.80466515, -0.047368936)
+
+                            over "link_8" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                            )
+                            {
+                                double[] newton:inertia = [0.00000477680254185404, 0.0000144483440357023, 0.0000136230642680714, 0.00000199112618266096, 8.08942658630742e-7, 3.28967761805947e-9]
+                                point3f physics:centerOfMass = (0.024974, 0.013395, -0.009946)
+                                float3 physics:diagonalInertia = (0.0000043153536, 0.000013668897, 0.00001486396)
+                                float physics:mass = 0.05659902
+                                quatf physics:principalAxes = (0.6508971, 0.75178576, -0.04507554, -0.09549522)
+                            }
+
+                            over "link_6" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                            )
+                            {
+                                double[] newton:inertia = [0.00000173160818830244, 0.00000924847030509817, 0.0000079822884896192, -4.2855673359809e-8, -6.37617665418813e-7, 1.6436464569936e-7]
+                                point3f physics:centerOfMass = (0.024455, 0.01349, -0.005982)
+                                float3 physics:diagonalInertia = (0.0000016671393, 0.00000802367, 0.000009271558)
+                                float physics:mass = 0.03769361
+                                quatf physics:principalAxes = (0.65659475, 0.75256604, -0.03173265, 0.03899672)
+                            }
+
+                            over "link_4" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                            )
+                            {
+                                double[] newton:inertia = [0.00000128261503768593, 0.0000045013414965348, 0.0000042896523367234, 9.47720303297269e-7, 4.52195726074827e-7, 6.36580583031753e-8]
+                                point3f physics:centerOfMass = (0.016616, 0.010578, -0.010082)
+                                float3 physics:diagonalInertia = (9.711224e-7, 0.0000042764714, 0.000004826015)
+                                float physics:mass = 0.026763596
+                                quatf physics:principalAxes = (0.55837893, 0.8170459, -0.070567355, -0.12517628)
+                            }
+
+                            over "link_2" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                            )
+                            {
+                                double[] newton:inertia = [0.00000421704223542208, 0.0000158043502267655, 0.0000142243708728373, 0.00000126911113519468, 6.8352180225431e-7, 5.74301049880439e-7]
+                                point3f physics:centerOfMass = (0.026167, 0.014498, -0.010377)
+                                float3 physics:diagonalInertia = (0.000004042063, 0.000014043794, 0.000016159905)
+                                float physics:mass = 0.062117126
+                                quatf physics:principalAxes = (0.5802274, 0.81221205, -0.024754528, -0.055091098)
+                            }
+
+                            over "link_10" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                            )
+                            {
+                                double[] newton:inertia = [0.00000474164955640273, 0.0000172113717567321, 0.0000141508826593768, 1.58422876228109e-7, -0.00000404642263274257, -2.56773868158156e-8]
+                                point3f physics:centerOfMass = (0.026821, -0.015578, -0.002374)
+                                float3 physics:diagonalInertia = (0.000003239474, 0.00001564766, 0.000017216771)
+                                float physics:mass = 0.05636821
+                                quatf physics:principalAxes = (0.7127358, 0.67881536, -0.13139004, 0.118127465)
+                            }
+
+                            over "link_9" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                            )
+                            {
+                                double[] newton:inertia = [0.0000021882300488928, 0.0000126424019282716, 0.000013586903895085, 0.00000112435119624395, -4.30418197876888e-7, 1.85656785609823e-7]
+                                point3f physics:centerOfMass = (0.024847, -0.018199, -0.007329)
+                                float3 physics:diagonalInertia = (0.0000020512996, 0.000012739617, 0.00001362662)
+                                float physics:mass = 0.056575414
+                                quatf physics:principalAxes = (0.995146, -0.08050327, -0.015071882, -0.054557957)
+                            }
+
+                            over "link_7" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                            )
+                            {
+                                double[] newton:inertia = [0.00000132883063827755, 0.00000777931118100237, 0.00000684619289198483, 2.33153813192404e-7, -7.98693265798052e-7, 2.88835845026923e-8]
+                                point3f physics:centerOfMass = (0.022348, -0.013712, -0.006589)
+                                float3 physics:diagonalInertia = (0.0000012071424, 0.000006959465, 0.000007787728)
+                                float physics:mass = 0.033363316
+                                quatf physics:principalAxes = (0.7061159, 0.7043655, -0.06245196, 0.037004728)
+                            }
+
+                            over "link_5" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                            )
+                            {
+                                double[] newton:inertia = [0.00000100657543414813, 0.00000448580630094024, 0.00000455015072809245, -8.64048721831298e-7, 3.13924095302705e-7, 7.7654517573744e-8]
+                                point3f physics:centerOfMass = (0.01632, -0.010578, -0.010581)
+                                float3 physics:diagonalInertia = (7.761044e-7, 0.000004577722, 0.000004688706)
+                                float physics:mass = 0.02676356
+                                quatf physics:principalAxes = (0.69296277, 0.7104874, 0.11215467, 0.049311247)
+                            }
+
+                            over "link_3" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                            )
+                            {
+                                double[] newton:inertia = [0.0000033296684377036, 0.0000163923260343048, 0.000015699720478095, -8.56777078042265e-7, -8.63701086790183e-8, 2.63045029231715e-8]
+                                point3f physics:centerOfMass = (0.025709, -0.014498, -0.011044)
+                                float3 physics:diagonalInertia = (0.0000032731382, 0.000015698939, 0.000016449638)
+                                float physics:mass = 0.062117126
+                                quatf physics:principalAxes = (0.69146556, 0.72166574, 0.021182042, 0.02500527)
+                            }
+
+                            over "link_11" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+                            )
+                            {
+                                double[] newton:inertia = [0.00000546538291733154, 0.0000176674729818409, 0.0000142463729223044, 7.58763409597889e-7, -0.00000301045180709396, 7.40083811688069e-7]
+                                point3f physics:centerOfMass = (0.027801, 0.014907, -0.001251)
+                                float3 physics:diagonalInertia = (0.0000044648295, 0.0000150918895, 0.00001782251)
+                                float physics:mass = 0.062130563
+                                quatf physics:principalAxes = (0.62883204, 0.7618813, -0.12399804, 0.09344355)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        def PhysicsPrismaticJoint "gripper_stroke_rco_1" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:maxForce = 100
+            float newton:velocityLimit = 1
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_8>
+            point3f physics:localPos0 = (0.0973, 0.108, 0.0017)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -0.002475
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsPrismaticJoint "gripper_stroke_rsa_2" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:maxForce = 100
+            float newton:velocityLimit = 1
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_6>
+            point3f physics:localPos0 = (0.0973, 0.058, -0.0333)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -0.0027
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsPrismaticJoint "gripper_stroke_pfs_3" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:maxForce = 100
+            float newton:velocityLimit = 1
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_4>
+            point3f physics:localPos0 = (0.0973, 0.008, -0.0333)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -0.002575
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsPrismaticJoint "gripper_stroke_fsa_4" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:maxForce = 100
+            float newton:velocityLimit = 1
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_2>
+            point3f physics:localPos0 = (0.0953, -0.045, -0.0398)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -0.00455
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsPrismaticJoint "gripper_stroke_qsx_5" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:maxForce = 100
+            float newton:velocityLimit = 1
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_10>
+            point3f physics:localPos0 = (0.0953, -0.115, -0.0398)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -0.003725
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsRevoluteJoint "angle1_6" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:maxForce = 100
+            float newton:velocityLimit = 57.29578
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12>
+            point3f physics:localPos0 = (0.05, -0.1, 0.471)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -180
+            float physics:upperLimit = 180
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsRevoluteJoint "angle2_7" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:maxForce = 100
+            float newton:velocityLimit = 57.29578
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13>
+            point3f physics:localPos0 = (-0.58, 0, 0.2195)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -180
+            float physics:upperLimit = 180
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsRevoluteJoint "angle3_8" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:maxForce = 100
+            float newton:velocityLimit = 57.29578
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0>
+            point3f physics:localPos0 = (-0.42, 0, -0.3065)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -180
+            float physics:upperLimit = 180
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsPrismaticJoint "distance3_9" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:maxForce = 100
+            float newton:velocityLimit = 1
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>
+            point3f physics:localPos0 = (0, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 0.1
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsPrismaticJoint "gripper_stroke_rco_mimic_1_10" (
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:maxForce = 100
+            rel newton:mimicJoint = </solidworks_exported_robot/Physics/gripper_stroke_rco_1>
+            float newton:velocityLimit = 1
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_9>
+            point3f physics:localPos0 = (0.0973, 0.102, 0.0017)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -0.002475
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsPrismaticJoint "gripper_stroke_rsa_mimic_1_11" (
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:maxForce = 100
+            rel newton:mimicJoint = </solidworks_exported_robot/Physics/gripper_stroke_rsa_2>
+            float newton:velocityLimit = 1
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_7>
+            point3f physics:localPos0 = (0.0973, 0.052, -0.0333)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -0.0027
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsPrismaticJoint "gripper_stroke_pfs_mimic_1_12" (
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:maxForce = 100
+            rel newton:mimicJoint = </solidworks_exported_robot/Physics/gripper_stroke_pfs_3>
+            float newton:velocityLimit = 1
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_5>
+            point3f physics:localPos0 = (0.0973, 0.002, -0.0333)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -0.002575
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsPrismaticJoint "gripper_stroke_fsa_mimic_1_13" (
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:maxForce = 100
+            rel newton:mimicJoint = </solidworks_exported_robot/Physics/gripper_stroke_fsa_4>
+            float newton:velocityLimit = 1
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_3>
+            point3f physics:localPos0 = (0.0953, -0.055, -0.0398)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -0.00455
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsPrismaticJoint "gripper_stroke_qsx_mimic_1_14" (
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:maxForce = 100
+            rel newton:mimicJoint = </solidworks_exported_robot/Physics/gripper_stroke_qsx_5>
+            float newton:velocityLimit = 1
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link/link_12/link_13/dummy_link_1_0/link_1/link_11>
+            point3f physics:localPos0 = (0.0953, -0.105, -0.0398)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -0.003725
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 100
+        }
+
+        def PhysicsFixedJoint "root_joint"
+        {
+            custom rel physics:body0
+            append rel physics:body0 = </solidworks_exported_robot>
+            custom rel physics:body1
+            append rel physics:body1 = </solidworks_exported_robot/Geometry/base_link>
+            point3f physics:localPos0 = (0, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+    }
+}
+

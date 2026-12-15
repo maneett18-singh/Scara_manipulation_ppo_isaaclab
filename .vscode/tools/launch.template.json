@@ -1,0 +1,38 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Train ScaraNew-Scara-Scara with skrl (PPO)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "isaaclab",
+            "args": [
+                "train",
+                "--rl_library", "skrl",
+                "--task", "ScaraNew-Scara-Scara",
+                "--num_envs", "4096",
+                "--algorithm", "PPO"            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Play ScaraNew-Scara-Scara with skrl (PPO)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "isaaclab",
+            "args": [
+                "play",
+                "--rl_library", "skrl",
+                "--task", "ScaraNew-Scara-Scara",
+                "--num_envs", "32",
+                "--algorithm", "PPO"            ],
+            "console": "integratedTerminal"
+        },
+    ]
+}
